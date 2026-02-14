@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wildlife Videos | Natures Nest</title>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        /* Video Card Hover Animation */
+        .video-card {
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .video-title {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg" style="background-color: #e3f2fd;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Natures Nest</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="mammals.html">Mammals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="reptiles.html">Reptiles</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="amphibians.html">Amphibians</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="birds.html">Birds</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Fish.html">Fishes</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">
+                            Explore more
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="videos.html">Videos</a></li>
+                            <li><a class="dropdown-item" href="facts.html">Interesting facts</a></li>
+                            <li><a class="dropdown-item" href="weird.html">Weird but true</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="container mt-5 text-center">
+        <h2 class="fw-bold">Wildlife Videos 🎥</h2>
+        <p class="mt-3">
+            Watch incredible wildlife moments from across the globe — from deep oceans
+            to African savannas and icy Arctic landscapes.
+        </p>
+    </section>
+
+    <!-- VIDEOS SECTION -->
+    <section class="container mt-5">
+        <div class="row text-center">
+
+            <!-- Lion Video -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow video-card">
+                    <iframe height="215" src="https://www.youtube.com/embed/OMkEVX23BdM" title="Lions Documentary"
+                        allowfullscreen></iframe>
+                    <div class="card-body">
+                        <h5 class="card-title video-title">🦁 Lions of the Savanna</h5>
+                        <p class="card-text">
+                            Experience the power and teamwork of lions in Africa’s vast grasslands.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ocean Life -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow video-card">
+                    <iframe height="215" src="https://www.youtube.com/embed/k2kiyWu_XNc?si=_QMn8zUiW9I4qjdG" title="Ocean Wildlife"
+                        allowfullscreen></iframe>
+                    <div class="card-body">
+                        <h5 class="card-title video-title">🌊 Deep Ocean Wonders</h5>
+                        <p class="card-text">
+                            Dive beneath the waves and discover fascinating marine creatures.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Elephant -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow video-card">
+                    <iframe height="215" src="https://www.youtube.com/embed/S9atRW1DgbQ?si=0C2Jm08A3Bfx5oaI" title="Elephants Documentary"
+                        allowfullscreen></iframe>
+                    <div class="card-body">
+                        <h5 class="card-title video-title">🐘 Gentle Giants</h5>
+                        <p class="card-text">
+                            Learn about the intelligence and strong family bonds of elephants.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="row text-center">
+
+            <!-- Arctic -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow video-card">
+                    <iframe height="215" src="https://www.youtube.com/embed/R2l9R9fT0GQ" title="Arctic Wildlife"
+                        allowfullscreen></iframe>
+                    <div class="card-body">
+                        <h5 class="card-title video-title">❄️ Arctic Survival</h5>
+                        <p class="card-text">
+                            See how polar animals survive extreme cold conditions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Birds of Prey -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow video-card">
+                    <iframe height="215" src="https://www.youtube.com/embed/aq7MljgYv4E" title="Birds of Prey"
+                        allowfullscreen></iframe>
+                    <div class="card-body">
+                        <h5 class="card-title video-title">🦅 Majestic Eagles</h5>
+                        <p class="card-text">
+                            Watch breathtaking aerial hunting skills of powerful birds.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rainforest -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow video-card">
+                    <iframe height="215" src="https://www.youtube.com/embed/1s9rFz2DgkA" title="Rainforest Documentary"
+                        allowfullscreen></iframe>
+                    <div class="card-body">
+                        <h5 class="card-title video-title">🌴 Rainforest Life</h5>
+                        <p class="card-text">
+                            Explore dense rainforests filled with biodiversity and color.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center text-lg-start text-dark mt-5" style="background-color: #e3f2fd;">
+        <div class="container p-4">
+            <div class="row">
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="text-uppercase fw-bold">Natures Nest</h5>
+                    <p>
+                        Explore the beauty of wildlife — mammals, reptiles, amphibians,
+                        and fascinating facts from the natural world.
+                    </p>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="text-uppercase fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="Mammals.html" class="text-dark text-decoration-none">Mammals</a></li>
+                        <li><a href="Reptiles.html" class="text-dark text-decoration-none">Reptiles</a></li>
+                        <li><a href="Amphibians.html" class="text-dark text-decoration-none">Amphibians</a></li>
+                        <li><a href="birds.html" class="text-dark text-decoration-none">Birds</a></li>
+                        <li><a href="Fish.html" class="text-dark text-decoration-none">Fish</a></li>
+                        <li><a href="facts.html" class="text-dark text-decoration-none">Interesting Facts</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-12 mb-4">
+                    <h5 class="text-uppercase fw-bold">Nature Quote</h5>
+                    <p>
+                        "In every walk with nature, one receives far more than he seeks."
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.1);">
+            © 2026 <strong>Natures Nest</strong> | All Rights Reserved
+        </div>
+    </footer>
+
+</body>
+
+</html>
